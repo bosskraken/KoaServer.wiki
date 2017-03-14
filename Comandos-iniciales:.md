@@ -1,5 +1,7 @@
-### iniciar proyecto nuevo:
+### Ejecutar el proyecto:
+* node --harmony index.js
 
+### iniciar proyecto nuevo:
 * npm init –f
 
 ###  Instalación koa:
