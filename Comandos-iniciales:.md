@@ -10,6 +10,9 @@
 ### Instalacion koa-loger:
 * npm install --save koa-logger
 
+### Instalacion bunyan
+* npm install --save bunyan
+
 
 ### Anotaciones:
 * --save: sobre npm guarda en el pakcage.json la instalación de la librería.
