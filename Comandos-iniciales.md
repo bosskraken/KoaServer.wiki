@@ -31,7 +31,9 @@ path.
 ### Validaciones:
  * npm install --save koa-validate
  * descripción -> librería que nos va a facilitar la vida con las validaciones de la
-información que envía el cliente en las peticiones que hace.
+información que envía el cliente en las peticiones que hace (tenemos disponibles
+una serie de métodos que nos permiten validar partes de la request como son el body,
+parámetros, query params, etc).
 
 ### Anotaciones:
 * --save: sobre npm guarda en el pakcage.json la instalación de la librería.
