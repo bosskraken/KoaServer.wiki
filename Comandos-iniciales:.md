@@ -10,4 +10,4 @@
 
 
 ### Anotaciones:
-* --save guarda el el pakcage.json la instalación de la librería 
+* --save: sobre npm guarda en el pakcage.json la instalación de la librería.
