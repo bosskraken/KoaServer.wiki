@@ -1,1 +1,1 @@
-[https://github.com/bosskraken/KoaServer/wiki/Detalles-t%C3%A9cnicos-sobre-el-desarrollo](https://github.com/bosskraken/KoaServer/wiki/Detalles-t%C3%A9cnicos-sobre-el-desarrollo)
+# [Detalles técnicos sobre el desarrollo](https://github.com/bosskraken/KoaServer/wiki/Detalles-t%C3%A9cnicos-sobre-el-desarrollo)
