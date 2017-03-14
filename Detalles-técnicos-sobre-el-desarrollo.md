@@ -34,6 +34,9 @@ path.
 información que envía el cliente en las peticiones que hace (tenemos disponibles
 una serie de métodos que nos permiten validar partes de la request como son el body,
 parámetros, query params, etc).
+### Templates:
+ * npm install --save koa-views@next ejs
+ * descripción-> permite renderizar html.
 
 ### Anotaciones:
 * --save: sobre npm guarda en el pakcage.json la instalación de la librería.
