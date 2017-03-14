@@ -9,6 +9,8 @@
 
 ### Instalación koa-loger:
 * npm install --save koa-logger
+* descripción -> librería de logger propia de koa, que nos muestra por consola
+información sobre la request que entra e información de cuando se responde
 
 ### Instalación bunyan
 * npm install --save bunyan
