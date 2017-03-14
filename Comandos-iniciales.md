@@ -1,5 +1,6 @@
 ### Ejecutar el proyecto:
 * node --harmony index.js
+* node start;  (si el script start esta declarado en el el package.json)
 
 ### iniciar proyecto nuevo:
 * npm init –f
