@@ -7,12 +7,12 @@
 ###  Instalación koa:
 * npm install –save koa@next
 
-### Instalacion koa-loger:
+### Instalación koa-loger:
 * npm install --save koa-logger
 
-### Instalacion bunyan
+### Instalación bunyan
 * npm install --save bunyan
-   *descripcion -> nos permite escribir logs en diferentes niveles (debug, info, warn, error, etc)
+ *descripción -> nos permite escribir logs en diferentes niveles (debug, info, warn, error, etc)
 
 
 ### Anotaciones:
