@@ -28,5 +28,10 @@ utilizando el path y el método de la petición (nos permite de una manera muy s
 todos nuestras rutas de una manera muy sencilla y por tanto añadir la versión en nuestro
 path.  
 
+### Validaciones:
+ * npm install --save koa-validate
+ * descripción -> librería que nos va a facilitar la vida con las validaciones de la
+información que envía el cliente en las peticiones que hace.
+
 ### Anotaciones:
 * --save: sobre npm guarda en el pakcage.json la instalación de la librería.
