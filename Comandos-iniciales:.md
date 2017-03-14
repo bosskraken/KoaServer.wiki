@@ -1,13 +1,13 @@
-# iniciar proyecto nuevo:
+### iniciar proyecto nuevo:
 
 * npm init –f
 
-# Instalación koa:
+###  Instalación koa:
 * npm install –save koa@next
 
-# Instalacion koa-loger:
+### Instalacion koa-loger:
 * npm install --save koa-logger
 
 
-## Anotaciones:
+### Anotaciones:
 * --save guarda el el pakcage.json la instalación de la librería 
