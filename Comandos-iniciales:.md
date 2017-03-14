@@ -12,7 +12,7 @@
 
 ### Instalación bunyan
 * npm install --save bunyan
- *descripción -> nos permite escribir logs en diferentes niveles (debug, info, warn, error, etc)
+ * descripción -> nos permite escribir logs en diferentes niveles (debug, info, warn, error, etc)
 
 
 ### Anotaciones:
