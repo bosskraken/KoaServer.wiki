@@ -18,9 +18,8 @@ información sobre la request que entra e información de cuando se responde
  * descripción -> nos permite escribir logs en diferentes niveles (debug, info, warn, error, etc)
 ### Router 
 * npm install --save koa-router@next koa-body@2
- * descripcion-> librería que nos permite enrutar las peticiones que entran en nuestro servidor
-utilizando el path y el método de la petición (nos permite de una manera muy sencilla definir urls y definir el método javascript
-que servirá cada petición)
+ * descripción-> librería que nos permite enrutar las peticiones que entran en nuestro servidor
+utilizando el path y el método de la petición (nos permite de una manera muy sencilla definir urls y definir el método javaScript que servirá cada petición)
 
 ### Anotaciones:
 * --save: sobre npm guarda en el pakcage.json la instalación de la librería.
