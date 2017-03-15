@@ -39,7 +39,7 @@ parámetros, query params, etc).
  * descripción-> permite renderizar html.
 
 ### Sesion:
- * npm install --save koa-views@next ejs
+ * npm install --save koa-convert koa-generic-session koa-generic-session-file
  * descripción-> koa nos permite gestionar sesiones por cliente. Estas
 sesiones se crean gracias a las cookies. Cada vez que un usuario hace una petición a un
 servidor con sesiones, el servidor setea una cookie en la respuesta con un id único para ese
