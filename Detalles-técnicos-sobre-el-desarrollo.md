@@ -38,5 +38,13 @@ parámetros, query params, etc).
  * npm install --save koa-views@next ejs
  * descripción-> permite renderizar html.
 
+### Sesion:
+ * npm install --save koa-views@next ejs
+ * descripción-> koa nos permite gestionar sesiones por cliente. Estas
+sesiones se crean gracias a las cookies. Cada vez que un usuario hace una petición a un
+servidor con sesiones, el servidor setea una cookie en la respuesta con un id único para ese
+cliente. Despues esa cookie es enviada por el browser cada vez que el usuario vuelve ha
+hacer una petición al servidor
+
 ### Anotaciones:
 * --save: sobre npm guarda en el pakcage.json la instalación de la librería.
