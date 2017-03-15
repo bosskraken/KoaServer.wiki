@@ -45,6 +45,7 @@ sesiones se crean gracias a las cookies. Cada vez que un usuario hace una petici
 servidor con sesiones, el servidor setea una cookie en la respuesta con un id único para ese
 cliente. Despues esa cookie es enviada por el browser cada vez que el usuario vuelve ha
 hacer una petición al servidor
+* Anotacion ---> La librería koa-genericsession aun no ha sido portada a koa2 por tanto tenemos que utilizar koa-convert para utilizar librerías de koa1 en koa2
 
 ### Anotaciones:
 * --save: sobre npm guarda en el pakcage.json la instalación de la librería.
