@@ -14,6 +14,7 @@
 * descripción -> librería de logger propia de koa, que nos muestra por consola
 información sobre la request que entra e información de cuando se responde.
 
+
 ### Instalación bunyan
 * npm install --save bunyan
  * descripción -> nos permite escribir logs en diferentes niveles (debug, info, warn, error, etc).
@@ -46,6 +47,11 @@ servidor con sesiones, el servidor setea una cookie en la respuesta con un id ú
 cliente. Despues esa cookie es enviada por el browser cada vez que el usuario vuelve ha
 hacer una petición al servidor
 * Anotacion ---> La librería koa-genericsession aun no ha sido portada a koa2 por tanto tenemos que utilizar koa-convert para utilizar librerías de koa1 en koa2
+
+### Instalación koa-loger:
+* npm install --save mongoose
+* descripción -> ORM (Object Relational Mapping) de MongoDB para nodejs. Nos permite
+definir esquemas de los objetos de una colección. El esquema es la definición de la estructura de un documento en la colección.
 
 ### Anotaciones:
 * --save: sobre npm guarda en el pakcage.json la instalación de la librería.
