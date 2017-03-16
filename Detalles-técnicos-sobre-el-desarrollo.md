@@ -48,7 +48,7 @@ cliente. Despues esa cookie es enviada por el browser cada vez que el usuario vu
 hacer una petición al servidor
 * Anotacion ---> La librería koa-genericsession aun no ha sido portada a koa2 por tanto tenemos que utilizar koa-convert para utilizar librerías de koa1 en koa2
 
-### Instalación koa-loger:
+### Instalación mongoose:
 * npm install --save mongoose
 * descripción -> ORM (Object Relational Mapping) de MongoDB para nodejs. Nos permite
 definir esquemas de los objetos de una colección. El esquema es la definición de la estructura de un documento en la colección.
